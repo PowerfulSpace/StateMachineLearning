@@ -1,10 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace StateMachineLearning.Shared.Domain
+﻿namespace StateMachineLearning.Shared.Domain
 {
-    internal class TransitionResult
-    {
-    }
+    public sealed record TransitionResult(bool Success, OrderState State, string? Reason);
+
 }

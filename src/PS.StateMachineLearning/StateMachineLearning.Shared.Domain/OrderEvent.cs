@@ -1,10 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace StateMachineLearning.Shared.Domain
+﻿namespace StateMachineLearning.Shared.Domain
 {
-    internal class OrderEvent
+    public enum OrderEvent
     {
+        Pay,
+        Ship,
+        Deliver,
+        Cancel,
     }
+
 }

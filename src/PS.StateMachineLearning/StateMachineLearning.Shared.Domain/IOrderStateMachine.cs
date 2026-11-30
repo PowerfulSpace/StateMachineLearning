@@ -1,10 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace StateMachineLearning.Shared.Domain
+﻿namespace StateMachineLearning.Shared.Domain
 {
-    internal interface IOrderStateMachine
+    public interface IOrderStateMachine
     {
+        OrderState CurrentState { get; }
+
+        Task<TransitionResult> FireAsync(OrderEvent evt, CancellationToken ct = default);
+
+        bool CanFire(OrderEvent evt);
     }
+
 }

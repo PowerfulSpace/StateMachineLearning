@@ -1,10 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace StateMachineLearning.Shared.Domain
+﻿namespace StateMachineLearning.Shared.Domain
 {
-    internal class OrderState
+    public enum OrderState
     {
+        Created,
+        Paid,
+        Shipped,
+        Delivered,
+        Cancelled,
     }
 }
