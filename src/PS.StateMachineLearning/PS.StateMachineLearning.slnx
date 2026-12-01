@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="StateMachineLearning.FluentDsl/StateMachineLearning.FluentDsl.csproj" Id="88ad5502-b085-499a-8243-850394778d24" />
   <Project Path="StateMachineLearning.Shared.Domain/StateMachineLearning.Shared.Domain.csproj" Id="4e0c5e79-e0ad-4c1d-b1e2-c2f5386eb0be" />
 </Solution>
