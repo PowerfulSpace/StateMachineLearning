@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\StateMachineLearning.Shared.Domain\StateMachineLearning.Shared.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
