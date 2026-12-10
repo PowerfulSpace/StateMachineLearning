@@ -4,4 +4,5 @@
   <Project Path="StateMachineLearning.Saga/StateMachineLearning.Saga.csproj" Id="fcad0752-addb-4377-b983-93eec6d6e66c" />
   <Project Path="StateMachineLearning.Shared.Domain/StateMachineLearning.Shared.Domain.csproj" Id="4e0c5e79-e0ad-4c1d-b1e2-c2f5386eb0be" />
   <Project Path="StateMachineLearning.Stateless/StateMachineLearning.Stateless.csproj" Id="345ed20a-9f76-484e-a724-3dc3abfb4d75" />
+  <Project Path="StateMachineLearning.StatePattern/StateMachineLearning.StatePattern.csproj" Id="162ecd78-e7d2-45fa-a7c8-a2684dae8048" />
 </Solution>
