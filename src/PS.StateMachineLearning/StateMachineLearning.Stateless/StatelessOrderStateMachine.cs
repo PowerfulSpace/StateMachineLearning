@@ -1,10 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using StateMachineLearning.Shared.Domain;
 
 namespace StateMachineLearning.Stateless
 {
-    internal class StatelessOrderStateMachine
+    public sealed class StatelessOrderStateMachine : IOrderStateMachine
     {
+        public OrderState CurrentState => throw new NotImplementedException();
+
+        public bool CanFire(OrderEvent evt)
+        {
+            throw new NotImplementedException();
+        }
+
+        public Task<TransitionResult> FireAsync(OrderEvent evt, CancellationToken ct = default)
+        {
+            throw new NotImplementedException();
+        }
     }
 }
